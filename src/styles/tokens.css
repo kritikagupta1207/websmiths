@@ -1,0 +1,68 @@
+:root {
+  /* Brand Colour Palette */
+  --wine-deepest: #160c12;
+  --wine: #24151e;
+  --wine-elevated: #2e1b26;
+  --burgundy: #542a39;
+  --burgundy-soft: #6c384b;
+  --coral: #d77d70;
+  --coral-bright: #e58e81;
+  --peach: #f0c9b5;
+  --cream: #f7ede3;
+  --cream-soft: #efe1d2;
+
+  /* Semantic Surfaces & Text */
+  --text-light: #f7ede3;
+  --text-light-muted: rgba(247, 237, 227, 0.72);
+  --text-light-subtle: rgba(247, 237, 227, 0.5);
+  --text-dark: #24151e;
+  --text-dark-muted: rgba(36, 21, 30, 0.76);
+  --text-dark-subtle: rgba(36, 21, 30, 0.56);
+
+  /* Borders */
+  --border-light: rgba(240, 201, 181, 0.16);
+  --border-light-strong: rgba(240, 201, 181, 0.34);
+  --border-dark: rgba(36, 21, 30, 0.14);
+  --border-dark-strong: rgba(36, 21, 30, 0.28);
+
+  /* Typography */
+  --font-display: 'Syne', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.5rem, 2.2vw, 2rem);
+  --text-3xl: clamp(2rem, 3.6vw, 3.25rem);
+  --text-4xl: clamp(2.6rem, 5.4vw, 4.75rem);
+  --text-hero: clamp(2.85rem, 6.4vw, 5.75rem);
+
+  /* Spacing & Layout */
+  --container-max: 1320px;
+  --section-pad-y: clamp(4.5rem, 8.5vw, 8rem);
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 40px;
+  --radius-pill: 9999px;
+
+  /* Shadows & Glows */
+  --shadow-soft: 0 24px 60px rgba(14, 7, 11, 0.34);
+  --shadow-card: 0 18px 45px rgba(14, 7, 11, 0.22);
+  --glow-coral: 0 16px 42px rgba(215, 125, 112, 0.26);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 220ms;
+  --dur-med: 420ms;
+  --dur-slow: 750ms;
+}

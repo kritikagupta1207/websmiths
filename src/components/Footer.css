@@ -1,0 +1,141 @@
+.site-footer {
+  position: relative;
+  padding: clamp(3.5rem, 6vw, 5rem) 0 2rem;
+  background: var(--wine-deepest);
+  color: var(--cream);
+  border-top: 1px solid var(--border-light);
+}
+
+.footer-top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) repeat(2, minmax(0, 0.7fr)) minmax(0, 1.1fr);
+  gap: clamp(2rem, 4vw, 3rem);
+  padding-bottom: clamp(2.5rem, 4.5vw, 3.5rem);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.footer-logo {
+  display: inline-block;
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--cream);
+  margin-bottom: 0.9rem;
+}
+
+.footer-logo-dot {
+  color: var(--coral);
+}
+
+.footer-brand-desc {
+  margin: 0 0 0.85rem;
+  max-width: 38ch;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--text-light-muted);
+}
+
+.footer-tagline {
+  margin: 0;
+  font-size: 1.18rem;
+  color: var(--peach);
+}
+
+.footer-col-heading {
+  margin: 0 0 1rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: var(--coral);
+}
+
+.footer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+}
+
+.footer-list a {
+  font-size: 0.92rem;
+  color: var(--text-light-muted);
+  transition: color var(--dur-fast) ease, padding-left var(--dur-fast) ease;
+}
+
+.footer-list a:hover {
+  color: var(--peach);
+  padding-left: 4px;
+}
+
+.footer-placeholders {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  color: var(--text-light-muted);
+}
+
+.ph-key {
+  font-size: 0.72rem;
+  color: var(--peach);
+}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.footer-social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.7rem;
+  padding: 0.36rem 0.72rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-light);
+  color: var(--cream);
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+
+.footer-social-pill:hover {
+  border-color: var(--coral);
+  background: rgba(215, 125, 112, 0.14);
+}
+
+.footer-bottom-bar {
+  padding-top: 1.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-light-subtle);
+}
+
+.footer-signature {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--peach);
+}
+
+@media (max-width: 1024px) {
+  .footer-top-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .footer-top-grid {
+    grid-template-columns: 1fr;
+  }
+}
